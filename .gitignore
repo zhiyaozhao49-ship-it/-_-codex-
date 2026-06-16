@@ -1,0 +1,11 @@
+# Word temporary lock files
+~$*.docx
+
+# Experiment 2 artifacts, not part of the experiment 1 repository
+实验二_典型系统的时域分析_赵智垚.docx
+build_report.py
+gen_results.py
+_figs/
+
+# Local/generated experiment 1 working cache; final DOCX embeds these images
+_exp1_border_assets/
